@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neuromante – Agentes Autónomos de IA para PYMEs</title>
+  <meta name="description" content="Neuromante diseña agentes de IA conversacionales que responden, califican y agendan citas por WhatsApp en menos de 10 segundos — 24/7 sin personal extra." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="Neuromante Imagotipo PNG.png" />
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#hero" class="navbar__brand">
+        <!-- Logo fondo oscuro para navbar oscura -->
+        <img src="Neuromante Imagotipo PNG.png" alt="Neuromante" class="navbar__logo" />
+      </a>
+      <nav class="navbar__links" id="navLinks">
+        <a href="#ideal-para">¿Para quién?</a>
+        <a href="#problema">El Problema</a>
+        <a href="#superpoderes">Superpoderes</a>
+        <a href="taller.html">Taller IA</a>
+        <a href="precios.html">Precios</a>
+        <a href="faqs.html">FAQs</a>
+        <a href="quienes-somos.html">Quiénes Somos</a>
+      </nav>
+      <button class="navbar__hamburger" id="hamburger" aria-label="Menú">&#9776;</button>
+    </div>
+  </header>
+
+  <!-- ========== SECCIÓN 1: HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="container hero__grid" style="align-items: flex-start; padding-top: 2rem;">
+
+      <!-- Columna izquierda: texto -->
+      <div class="hero__text">
+        <h1 class="hero__h1">
+          Responde a tus clientes en<br />
+          <span class="gradient-text">menos de 10 segundos</span>…<br />
+          sin contratar a nadie.
+        </h1>
+        <p class="hero__sub">
+          Tu PYME merece un equipo que nunca duerme. Nuestros agentes de IA atienden, califican y agendan citas por WhatsApp — de noche, en fin de semana y en tiempo real.
+        </p>
+        <ul class="hero__bullets">
+          <li><span class="bullet-icon"><i data-lucide="zap"></i></span> Respuesta instantánea en WhatsApp, 24 / 7 / 365</li>
+          <li><span class="bullet-icon"><i data-lucide="shield-check"></i></span> Tu marca, tu tono, tu control total — sin "robots genéricos"</li>
+        </ul>
+      </div>
+
+      <!-- Columna derecha: mockup de teléfono con chat -->
+      <div class="hero__visual" style="display: flex; flex-direction: column; align-items: center; gap: 2rem;">
+        <!-- Imagen banner principal — muestra el teléfono con el agente IA -->
+        <div class="hero__image-wrapper" style="width: 100%;">
+          <img src="Imagen banner.png" alt="Agente IA de Neuromante respondiendo clientes por WhatsApp" class="hero__banner-img" style="width: 100%; border-radius: var(--radius); box-shadow: var(--shadow-glow);" />
+        </div>
+        <a href="https://wa.me/5219902315899?text=Me%20interesa%20el%20demo%20del%20agente%20IA%20en%20WhatsApp" target="_blank" class="btn btn--primary hero__cta" id="heroCTA" style="width: 100%; justify-content: center;">
+          <i data-lucide="message-circle"></i> Ver Demo en Vivo por WhatsApp
+        </a>
+        <p style="text-align: center; margin-top: 1rem; color: var(--text-muted); font-size: 0.95rem;">
+          Si atiendes clientes, agendas citas o vendes servicios — este agente es tuyo.
+        </p>
+      </div>
+
+    </div>
+    <!-- Fondo decorativo: constelación de puntos (se dibuja con CSS/pseudo-elementos) -->
+    <div class="hero__bg-glow" aria-hidden="true"></div>
+  </section>
+
+  <!-- ========== SECCIÓN 2: IDEAL PARA ========== -->
+  <section class="ideal-para" id="ideal-para">
+    <div class="container">
+      <h2 class="section-title" style="font-size: clamp(1.8rem, 3vw, 2.5rem);">Diseñado para liberar tu tiempo y automatizar la atención de tus clientes para todo tipo de negocios</h2>
+
+      <div class="ideal-grid">
+
+        <!-- Tarjeta 1 -->
+        <div class="ideal-card-wrapper" tabindex="0" onclick="this.classList.toggle('flipped')">
+          <div class="ideal-card-inner">
+            <div class="ideal-card-front">
+              <div class="ideal-card__icon"><i data-lucide="stethoscope"></i></div>
+              <h3 class="ideal-card__title">Salud y Bienestar</h3>
+              <ul class="front-examples">
+                <li>Psicólogos</li><li>Dentistas</li><li>Nutriólogos</li><li>Fisioterapeutas</li><li>Médicos generales</li>
+              </ul>
+              <div class="flip-hint">Ver beneficios <i data-lucide="zap"></i></div>
+            </div>
+            <div class="ideal-card-back">
+              <h3 class="back-title">Beneficios para el negocio</h3>
+              <ul class="back-benefits">
+                <li><i data-lucide="check"></i> Agenda automática 24/7</li>
+                <li><i data-lucide="check"></i> Menos saturación en recepción</li>
+                <li><i data-lucide="check"></i> Confirmación automática de citas</li>
+                <li><i data-lucide="check"></i> Reducción de cancelaciones</li>
+                <li><i data-lucide="check"></i> Seguimiento automatizado de pacientes</li>
+              </ul>
+              <a href="precios.html" class="btn btn--outline btn--sm back-btn" onclick="event.stopPropagation()">Ver precios</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta 2 -->
+        <div class="ideal-card-wrapper" tabindex="0" onclick="this.classList.toggle('flipped')">
+          <div class="ideal-card-inner">
+            <div class="ideal-card-front">
+              <div class="ideal-card__icon"><i data-lucide="briefcase"></i></div>
+              <h3 class="ideal-card__title">Finanzas y Seguros</h3>
+              <ul class="front-examples">
+                <li>Agentes de seguros</li><li>Brokers hipotecarios</li><li>Asesores financieros</li><li>Créditos automotrices</li><li>Despachos patrimoniales</li>
+              </ul>
+              <div class="flip-hint">Ver beneficios <i data-lucide="zap"></i></div>
+            </div>
+            <div class="ideal-card-back">
+              <h3 class="back-title">Beneficios para el negocio</h3>
+              <ul class="back-benefits">
+                <li><i data-lucide="check"></i> Precalificación automática</li>
+                <li><i data-lucide="check"></i> Agenda automática de asesorías</li>
+                <li><i data-lucide="check"></i> Seguimiento inteligente</li>
+                <li><i data-lucide="check"></i> Menos tiempo perdido</li>
+                <li><i data-lucide="check"></i> Mayor conversión de prospectos</li>
+              </ul>
+              <a href="precios.html" class="btn btn--outline btn--sm back-btn" onclick="event.stopPropagation()">Ver precios</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta 3 -->
+        <div class="ideal-card-wrapper" tabindex="0" onclick="this.classList.toggle('flipped')">
+          <div class="ideal-card-inner">
+            <div class="ideal-card-front">
+              <div class="ideal-card__icon"><i data-lucide="sparkles"></i></div>
+              <h3 class="ideal-card__title">Belleza y Estética</h3>
+              <ul class="front-examples">
+                <li>Spas</li><li>Barberías</li><li>Salones de belleza</li><li>Clínicas estéticas</li><li>Nail studios</li>
+              </ul>
+              <div class="flip-hint">Ver beneficios <i data-lucide="zap"></i></div>
+            </div>
+            <div class="ideal-card-back">
+              <h3 class="back-title">Beneficios para el negocio</h3>
+              <ul class="back-benefits">
+                <li><i data-lucide="check"></i> Más citas confirmadas</li>
+                <li><i data-lucide="check"></i> Reducción de "no shows"</li>
+                <li><i data-lucide="check"></i> Agenda automatizada</li>
+                <li><i data-lucide="check"></i> Reagendado inteligente</li>
+                <li><i data-lucide="check"></i> Promoción automática</li>
+              </ul>
+              <a href="precios.html" class="btn btn--outline btn--sm back-btn" onclick="event.stopPropagation()">Ver precios</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta 4 -->
+        <div class="ideal-card-wrapper" tabindex="0" onclick="this.classList.toggle('flipped')">
+          <div class="ideal-card-inner">
+            <div class="ideal-card-front">
+              <div class="ideal-card__icon"><i data-lucide="graduation-cap"></i></div>
+              <h3 class="ideal-card__title">Educación y Academias</h3>
+              <ul class="front-examples">
+                <li>Escuelas privadas</li><li>Academias de idiomas</li><li>Cursos online</li><li>Centros de capacitación</li><li>Bootcamps</li>
+              </ul>
+              <div class="flip-hint">Ver beneficios <i data-lucide="zap"></i></div>
+            </div>
+            <div class="ideal-card-back">
+              <h3 class="back-title">Beneficios para el negocio</h3>
+              <ul class="back-benefits">
+                <li><i data-lucide="check"></i> Respuestas automáticas</li>
+                <li><i data-lucide="check"></i> Inscripciones simplificadas</li>
+                <li><i data-lucide="check"></i> Menos carga administrativa</li>
+                <li><i data-lucide="check"></i> Seguimiento automatizado</li>
+                <li><i data-lucide="check"></i> Mayor captación de alumnos</li>
+              </ul>
+              <a href="precios.html" class="btn btn--outline btn--sm back-btn" onclick="event.stopPropagation()">Ver precios</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta 5 -->
+        <div class="ideal-card-wrapper" tabindex="0" onclick="this.classList.toggle('flipped')">
+          <div class="ideal-card-inner">
+            <div class="ideal-card-front">
+              <div class="ideal-card__icon"><i data-lucide="hotel"></i></div>
+              <h3 class="ideal-card__title">Hospedaje y Rentas</h3>
+              <ul class="front-examples">
+                <li>Hoteles boutique</li><li>Airbnb managers</li><li>Villas vacacionales</li><li>Hostales</li><li>Property managers</li>
+              </ul>
+              <div class="flip-hint">Ver beneficios <i data-lucide="zap"></i></div>
+            </div>
+            <div class="ideal-card-back">
+              <h3 class="back-title">Beneficios para el negocio</h3>
+              <ul class="back-benefits">
+                <li><i data-lucide="check"></i> Atención 24/7</li>
+                <li><i data-lucide="check"></i> Automatización de reservaciones</li>
+                <li><i data-lucide="check"></i> Confirmaciones automáticas</li>
+                <li><i data-lucide="check"></i> Menor carga operativa</li>
+                <li><i data-lucide="check"></i> Mayor velocidad de respuesta</li>
+              </ul>
+              <a href="precios.html" class="btn btn--outline btn--sm back-btn" onclick="event.stopPropagation()">Ver precios</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta 6 -->
+        <div class="ideal-card-wrapper" tabindex="0" onclick="this.classList.toggle('flipped')">
+          <div class="ideal-card-inner">
+            <div class="ideal-card-front">
+              <div class="ideal-card__icon"><i data-lucide="paw-print"></i></div>
+              <h3 class="ideal-card__title">Mascotas y Veterinaria</h3>
+              <ul class="front-examples">
+                <li>Clínicas veterinarias</li><li>Hospitales veterinarios</li><li>Grooming</li><li>Guarderías caninas</li><li>Pet shops</li>
+              </ul>
+              <div class="flip-hint">Ver beneficios <i data-lucide="zap"></i></div>
+            </div>
+            <div class="ideal-card-back">
+              <h3 class="back-title">Beneficios para el negocio</h3>
+              <ul class="back-benefits">
+                <li><i data-lucide="check"></i> Agenda automatizada</li>
+                <li><i data-lucide="check"></i> Recordatorios de vacunas</li>
+                <li><i data-lucide="check"></i> Menos llamadas repetitivas</li>
+                <li><i data-lucide="check"></i> Seguimiento de mascotas</li>
+                <li><i data-lucide="check"></i> Mayor recurrencia de clientes</li>
+              </ul>
+              <a href="precios.html" class="btn btn--outline btn--sm back-btn" onclick="event.stopPropagation()">Ver precios</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta 7 -->
+        <div class="ideal-card-wrapper" tabindex="0" onclick="this.classList.toggle('flipped')">
+          <div class="ideal-card-inner">
+            <div class="ideal-card-front">
+              <div class="ideal-card__icon"><i data-lucide="wrench"></i></div>
+              <h3 class="ideal-card__title">Talleres y Servicios</h3>
+              <ul class="front-examples">
+                <li>Talleres mecánicos</li><li>Electricistas</li><li>Plomeros</li><li>Aire acondicionado</li><li>Reparación</li>
+              </ul>
+              <div class="flip-hint">Ver beneficios <i data-lucide="zap"></i></div>
+            </div>
+            <div class="ideal-card-back">
+              <h3 class="back-title">Beneficios para el negocio</h3>
+              <ul class="back-benefits">
+                <li><i data-lucide="check"></i> Solicitudes organizadas</li>
+                <li><i data-lucide="check"></i> Cotizaciones rápidas</li>
+                <li><i data-lucide="check"></i> Agenda optimizada</li>
+                <li><i data-lucide="check"></i> Menos interrupciones</li>
+                <li><i data-lucide="check"></i> Mayor velocidad de atención</li>
+              </ul>
+              <a href="precios.html" class="btn btn--outline btn--sm back-btn" onclick="event.stopPropagation()">Ver precios</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta 8 -->
+        <div class="ideal-card-wrapper" tabindex="0" onclick="this.classList.toggle('flipped')">
+          <div class="ideal-card-inner">
+            <div class="ideal-card-front">
+              <div class="ideal-card__icon"><i data-lucide="scale"></i></div>
+              <h3 class="ideal-card__title">Servicios Legales</h3>
+              <ul class="front-examples">
+                <li>Despachos jurídicos</li><li>Notarías</li><li>Abogados familiares</li><li>Fiscalistas</li><li>Abogados corporativos</li>
+              </ul>
+              <div class="flip-hint">Ver beneficios <i data-lucide="zap"></i></div>
+            </div>
+            <div class="ideal-card-back">
+              <h3 class="back-title">Beneficios para el negocio</h3>
+              <ul class="back-benefits">
+                <li><i data-lucide="check"></i> Filtrado automático</li>
+                <li><i data-lucide="check"></i> Agenda automatizada</li>
+                <li><i data-lucide="check"></i> Captura organizada</li>
+                <li><i data-lucide="check"></i> Menos consultas no viables</li>
+                <li><i data-lucide="check"></i> Seguimiento de prospectos</li>
+              </ul>
+              <a href="precios.html" class="btn btn--outline btn--sm back-btn" onclick="event.stopPropagation()">Ver precios</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta 9 -->
+        <div class="ideal-card-wrapper" tabindex="0" onclick="this.classList.toggle('flipped')">
+          <div class="ideal-card-inner">
+            <div class="ideal-card-front">
+              <div class="ideal-card__icon"><i data-lucide="headset"></i></div>
+              <h3 class="ideal-card__title">Outsourcing y Servicios</h3>
+              <ul class="front-examples">
+                <li>Soporte técnico</li><li>Desarrollo de software</li><li>Recursos humanos</li><li>Nómina</li><li>Centros de contacto</li>
+              </ul>
+              <div class="flip-hint">Ver beneficios <i data-lucide="zap"></i></div>
+            </div>
+            <div class="ideal-card-back">
+              <h3 class="back-title">Beneficios para el negocio</h3>
+              <ul class="back-benefits">
+                <li><i data-lucide="check"></i> Automatización de tickets</li>
+                <li><i data-lucide="check"></i> Atención simultánea</li>
+                <li><i data-lucide="check"></i> Menor carga operativa</li>
+                <li><i data-lucide="check"></i> Escalamiento inteligente</li>
+                <li><i data-lucide="check"></i> Reducción de costos</li>
+              </ul>
+              <a href="precios.html" class="btn btn--outline btn--sm back-btn" onclick="event.stopPropagation()">Ver precios</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+
+    </div>
+  </section>
+
+  <!-- ========== SECCIÓN 3: PROBLEMA VS SOLUCIÓN ========== -->
+  <section class="problema" id="problema">
+    <div class="container">
+      <h2 class="section-title" style="font-size: clamp(1.5rem, 3vw, 2.4rem);">
+        ¿Tus clientes siguen atrapados leyendo un menu de opciones:<br />
+        <em>'Por favor, ingresa el número 1 para ventas, 2 para soporte, 3..'?</em>
+      </h2>
+      <p class="section-sub">Cada segundo que tardan en ser atendidos es dinero que se va con la competencia.</p>
+
+      <div class="problema__grid">
+
+        <!-- Columna izquierda: El Problema -->
+        <div class="problema__col problema__col--bad">
+          <div class="problema__col-header">
+            <span class="col-icon col-icon--bad"><i data-lucide="bot"></i></span>
+            <h3>El Robot Antiguo</h3>
+          </div>
+          <ul class="problema__list">
+            <li class="problema__item problema__item--bad">
+              <span class="item-icon item-icon--x"><i data-lucide="x-circle"></i></span>
+              <div>
+                <strong>Menús interminables</strong>
+                <p>El cliente navega 5 opciones para algo simple y acaba frustrado o colgando.</p>
+              </div>
+            </li>
+            <li class="problema__item problema__item--bad">
+              <span class="item-icon item-icon--x"><i data-lucide="x-circle"></i></span>
+              <div>
+                <strong>Solo en horario de oficina</strong>
+                <p>A las 9 pm el cliente necesita info y nadie responde. Mañana ya compró en otro lado.</p>
+              </div>
+            </li>
+            <li class="problema__item problema__item--bad">
+              <span class="item-icon item-icon--x"><i data-lucide="x-circle"></i></span>
+              <div>
+                <strong>Respuestas genéricas</strong>
+                <p>"Su solicitud ha sido recibida." — sin contexto, sin seguimiento, sin cierre.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Columna derecha: La Solución -->
+        <div class="problema__col problema__col--good">
+          <div class="problema__col-header">
+            <span class="col-icon col-icon--good"><i data-lucide="brain-circuit"></i></span>
+            <h3>Tu Aliado Neuromante</h3>
+          </div>
+          <ul class="problema__list">
+            <li class="problema__item problema__item--good">
+              <span class="item-icon item-icon--check"><i data-lucide="circle-check"></i></span>
+              <div>
+                <strong>Conversación natural e instantánea</strong>
+                <p>El cliente escribe como habla. El agente entiende, responde y avanza en segundos.</p>
+              </div>
+            </li>
+            <li class="problema__item problema__item--good">
+              <span class="item-icon item-icon--check"><i data-lucide="circle-check"></i></span>
+              <div>
+                <strong>Disponible 24 / 7 / 365</strong>
+                <p>Fines de semana, feriados, madrugadas — el agente nunca se va a casa.</p>
+              </div>
+            </li>
+            <li class="problema__item problema__item--good">
+              <span class="item-icon item-icon--check"><i data-lucide="circle-check"></i></span>
+              <div>
+                <strong>Personalizado con tu voz</strong>
+                <p>Habla con el tono de tu marca, conoce tus servicios y cierra la cita ahí mismo.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECCIÓN CONFIANZA ========== -->
+  <section class="confianza" id="confianza">
+    <div class="container">
+      <!-- Franja de confianza -->
+      <div class="trust-strip">
+        <div class="trust-item">
+          <span class="trust-icon"><i data-lucide="sliders-horizontal"></i></span>
+          <h4>Control Total</h4>
+          <p>Tú defines qué puede y qué no puede decir tu agente — en todo momento.</p>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon"><i data-lucide="ban"></i></span>
+          <h4>Cero Inventos</h4>
+          <p>El agente solo responde con la información que tú le proporcionas. Sin alucinaciones.</p>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon"><i data-lucide="map-pin"></i></span>
+          <h4>Hecho para México</h4>
+          <p>Entiende modismos, contexto local y la forma en que tus clientes realmente hablan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECCIÓN 4: SUPERPODERES (Z-Pattern) ========== -->
+  <section class="superpoderes" id="superpoderes">
+    <div class="container">
+      <h2 class="section-title">Los <span class="gradient-text">7 Superpoderes</span> de tu Agente</h2>
+      <p class="section-sub">Resultados medibles desde la primera semana de operación.</p>
+
+      <!-- Fila 1: Texto izq / Imagen der -->
+      <div class="superpower superpower--row">
+        <div class="superpower__text">
+          <span class="superpower__number">01</span>
+          <h3 class="superpower__title"><span class="sp-icon"><i data-lucide="zap"></i></span> Atención y Filtro Radical</h3>
+          <p>Tu agente recibe cada mensaje, identifica la intención del cliente y lo guía al siguiente paso — sin que toques el teléfono. Resuelve el 80% de consultas repetitivas (precios, horarios, ubicaciones) de forma autónoma.</p>
+          <blockquote class="superpower__quote">
+            <strong>Impacto:</strong> Aumenta las conversiones al no dejar a ningún cliente esperando. Tu equipo solo recibe prospectos calificados y listos para avanzar.
+          </blockquote>
+        </div>
+        <div class="superpower__visual">
+          <img src="sp_01_chat_es_1779153077788.png" alt="WhatsApp Chat Mockup" class="superpower__img" />
+        </div>
+      </div>
+
+      <!-- Fila 2: Imagen izq / Texto der -->
+      <div class="superpower superpower--row superpower--reversed">
+        <div class="superpower__visual">
+          <img src="sp_04_reactivation_chat_es_1779166538039.png" alt="Reactivation Chat" class="superpower__img" />
+        </div>
+        <div class="superpower__text">
+          <span class="superpower__number">02</span>
+          <h3 class="superpower__title"><span class="sp-icon"><i data-lucide="refresh-cw"></i></span> Retoma de Conversaciones</h3>
+          <p>¿Prospectos que dejaron de responder o pausaron el chat a la mitad del proceso? El agente envía mensajes de seguimiento de forma proactiva y natural, sin parecer spam, invitando al cliente a retomar el hilo justo donde se quedó.</p>
+          <blockquote class="superpower__quote">
+            <strong>Impacto:</strong> Evitas que los leads se enfríen por falta de atención, garantizando que el proceso avance de manera constante sin requerir esfuerzo manual de tu equipo.
+          </blockquote>
+        </div>
+      </div>
+
+      <!-- Fila 3: Texto izq / Imagen der -->
+      <div class="superpower superpower--row">
+        <div class="superpower__text">
+          <span class="superpower__number">03</span>
+          <h3 class="superpower__title"><span class="sp-icon"><i data-lucide="brain"></i></span> Memoria de Contexto</h3>
+          <p>A diferencia de un chatbot genérico, tu agente recuerda el historial, las objeciones previas y las preferencias de cada cliente. Cada conversación continúa donde se quedó — reduciendo fricción y acelerando el cierre.</p>
+          <blockquote class="superpower__quote">
+            <strong>Impacto:</strong> El cliente no tiene que repetirse. La experiencia se siente personalizada y humana desde el primer mensaje.
+          </blockquote>
+        </div>
+        <div class="superpower__visual">
+          <img src="sp_05_ai_profile_es_v2_1779166549822.png" alt="AI Customer Profile" class="superpower__img" />
+        </div>
+      </div>
+
+      <!-- Fila 4: Imagen izq / Texto der -->
+      <div class="superpower superpower--row superpower--reversed">
+        <div class="superpower__visual">
+          <img src="sp_03_dashboard_leads_es_1779166527653.png" alt="Leads Dashboard" class="superpower__img" />
+        </div>
+        <div class="superpower__text">
+          <span class="superpower__number">04</span>
+          <h3 class="superpower__title"><span class="sp-icon"><i data-lucide="bell-ring"></i></span> Alertas de Intención de Compra</h3>
+          <p>La IA clasifica cada lead en tiempo real: frío, tibio o caliente. Cuando un cliente está listo para comprar, tu ejecutivo recibe una alerta inmediata por WhatsApp o Email — tú cierras el trato en el momento preciso.</p>
+          <blockquote class="superpower__quote">
+            <strong>Impacto:</strong> Priorizas tus esfuerzos de ventas en los clientes con mayor probabilidad de cierre, maximizando tus ingresos sin desperdiciar tiempo.
+          </blockquote>
+        </div>
+      </div>
+
+      <!-- Fila 5: Texto izq / Imagen der -->
+      <div class="superpower superpower--row">
+        <div class="superpower__text">
+          <span class="superpower__number">05</span>
+          <h3 class="superpower__title"><span class="sp-icon"><i data-lucide="calendar-check"></i></span> Administra tu agenda</h3>
+          <p>El agente sincroniza tu disponibilidad y agenda citas directamente en Google Calendar en tiempo real — incluso a las 2am del domingo. Sin intervención humana, sin errores de doble reserva.</p>
+          <blockquote class="superpower__quote">
+            <strong>Impacto:</strong> Elimina el trabajo manual de agendar y confirmar, reduciendo drásticamente los "no shows" y optimizando el tiempo de tu equipo.
+          </blockquote>
+        </div>
+        <div class="superpower__visual">
+          <img src="sp_02_calendar_es_1779153089528.png" alt="Digital Calendar" class="superpower__img" />
+        </div>
+      </div>
+
+      <!-- Fila 6: Imagen izq / Texto der -->
+      <div class="superpower superpower--row superpower--reversed">
+        <div class="superpower__visual">
+          <img src="sp_06_omnichannel_es_1779166561766.png" alt="Omnichannel Diagram" class="superpower__img" />
+        </div>
+        <div class="superpower__text">
+          <span class="superpower__number">06</span>
+          <h3 class="superpower__title"><span class="sp-icon"><i data-lucide="globe"></i></span> Multi-canal y Multilingüe</h3>
+          <p>Un solo agente, todos tus canales. WhatsApp, Instagram DM, Facebook Messenger y Email — con la misma conversación y contexto sin importar por dónde escriba el cliente. Y en más de 50 idiomas sin contratar personal nativo.</p>
+          <blockquote class="superpower__quote">
+            <strong>Impacto:</strong> Expande a nuevos mercados y atiende clientes internacionales sin aumentar tu equipo.
+          </blockquote>
+        </div>
+      </div>
+
+      <!-- Fila 7: Texto izq / Imagen der -->
+      <div class="superpower superpower--row">
+        <div class="superpower__text">
+          <span class="superpower__number">07</span>
+          <h3 class="superpower__title"><span class="sp-icon"><i data-lucide="bar-chart-2"></i></span> Dashboard de Inteligencia</h3>
+          <p>Transforma chats invisibles en datos estratégicos. Tu panel de control muestra en tiempo real qué preguntan tus clientes, qué les duele, por qué compran y por qué se van. Deja de adivinar — empieza a decidir con datos.</p>
+          <blockquote class="superpower__quote">
+            <strong>Impacto:</strong> Dejas de adivinar por qué no vendes. Obtienes registros claros de cada interacción para optimizar tu estrategia comercial.
+          </blockquote>
+        </div>
+        <div class="superpower__visual">
+          <img src="sp_07_analytics_es_1779166574955.png" alt="Analytics Dashboard" class="superpower__img" />
+        </div>
+      </div>
+
+      <!-- Call to Action Final -->
+      <div class="superpoderes__cta" style="text-align: center; margin-top: 6rem; padding: 4rem 2rem; background: rgba(0,212,255,0.03); border-radius: 24px; border: 1px solid var(--border);">
+        <h2 style="font-size: 2.2rem; margin-bottom: 1.5rem; font-weight: 700;">¿Listo para transformar tu negocio?</h2>
+        <p style="color: var(--text-muted); margin-bottom: 2.5rem; font-size: 1.1rem;">Deja que la IA tome el control de tu atención al cliente hoy mismo.</p>
+        <a href="https://wa.me/5219902315899?text=Me%20interesa%20el%20demo%20del%20agente%20IA%20en%20WhatsApp" target="_blank" class="btn btn--primary" style="font-size: 1.2rem; padding: 1rem 2.5rem;">
+          <i data-lucide="message-circle"></i> Hablar con Neuromante
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+
+
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__inner" style="align-items: center; text-align: center;">
+      
+      <!-- Columna 1: Links Parte 1 -->
+      <nav class="footer__links" aria-label="Footer navigation 1" style="align-items: center;">
+        <a href="index.html#ideal-para">¿Para quién?</a>
+        <a href="index.html#problema">El Problema</a>
+        <a href="index.html#superpoderes">Superpoderes</a>
+        <a href="taller.html">Taller IA</a>
+      </nav>
+
+      <!-- Columna 2: Links Parte 2 -->
+      <nav class="footer__links" aria-label="Footer navigation 2" style="align-items: center;">
+        <a href="precios.html">Precios</a>
+        <a href="faqs.html">FAQs</a>
+        <a href="quienes-somos.html">Quiénes Somos</a>
+      </nav>
+
+      <!-- Columna 3: Social & Copyright -->
+      <div class="footer__brand-block" style="display: flex; flex-direction: column; align-items: center; gap: 1rem;">
+        <div style="display: flex; gap: 1rem; align-items: center;">
+          <a href="https://www.facebook.com/NeuromanteIA" target="_blank" aria-label="Facebook" style="transition: transform var(--transition); display: inline-block;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+            <img src="facebook.png" alt="Facebook Neuromante" style="width: 36px; height: auto; object-fit: contain;" />
+          </a>
+          <a href="https://www.instagram.com/neuromante_ia" target="_blank" aria-label="Instagram" style="transition: transform var(--transition); display: inline-block;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+            <img src="Intagram.png" alt="Instagram Neuromante" style="width: 36px; height: auto; object-fit: contain;" />
+          </a>
+        </div>
+        <p class="footer__copy" style="font-size: 0.9rem; margin: 0; margin-bottom: 0.5rem;">&copy; 2025 Neuromante.<br>Todos los derechos reservados.</p>
+        <a href="https://wa.me/5219993879043" target="_blank" style="display: flex; align-items: center; gap: 0.5rem; color: var(--text-muted); font-size: 0.9rem; transition: color var(--transition); text-decoration: none;" onmouseover="this.style.color='var(--cyan)'" onmouseout="this.style.color='var(--text-muted)'">
+          <img src="icons8-whatsapp-50.png" alt="WhatsApp" style="width: 24px; height: 24px; object-fit: contain;" />
+          <span>(999) 387 90 43</span>
+        </a>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neuromante – Agentes Autónomos de IA para PYMEs</title>
+  <meta name="description" content="Neuromante diseña agentes de IA conversacionales que responden, califican y agendan citas por WhatsApp en menos de 10 segundos — 24/7 sin personal extra." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="Neuromante Imagotipo PNG.png" />
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#hero" class="navbar__brand">
+        <!-- Logo fondo oscuro para navbar oscura -->
+        <img src="Neuromante Imagotipo PNG.png" alt="Neuromante" class="navbar__logo" />
+      </a>
+      <nav class="navbar__links" id="navLinks">
+        <a href="index.html#ideal-para">¿Para quién?</a>
+        <a href="index.html#problema">El Problema</a>
+        <a href="index.html#superpoderes">Superpoderes</a>
+        <a href="taller.html">Taller IA</a>
+        <a href="precios.html">Precios</a>
+        <a href="faqs.html">FAQs</a>
+        <a href="quienes-somos.html">Quiénes Somos</a>
+      </nav>
+      <button class="navbar__hamburger" id="hamburger" aria-label="Menú">&#9776;</button>
+    </div>
+  </header>
+
+
+
+  <!-- ========== SECCIÓN 5: PRECIOS ========== -->
+  <section class="precios" id="precios">
+    <div class="container">
+      <h2 class="section-title">Un Plan para Cada Etapa de tu Negocio</h2>
+      <p class="section-sub">Sin contratos anuales. Sin letra pequeña. Escala cuando estés listo.</p>
+
+      <div class="precios__grid">
+
+        <!-- Tarjeta 1: CORE -->
+        <div class="pricing-card" id="planCore">
+          <div class="pricing-card__header">
+            <h3 class="pricing-card__name">CORE</h3>
+            <p class="pricing-card__tagline">El sistema operativo fundamental para la atención digital</p>
+          </div>
+          <div class="pricing-dual">
+            <div class="price-block price-block--setup">
+              <span class="price-block__label">Configuración · Pago Único</span>
+              <div class="price-block__amount"><span class="price-currency">$</span><span class="price-amount">2,900</span><span class="price-period">MXN</span></div>
+            </div>
+            <div class="price-block__divider">+</div>
+            <div class="price-block price-block--monthly">
+              <span class="price-block__label">Mantenimiento Mensual</span>
+              <div class="price-block__amount"><span class="price-currency">$</span><span class="price-amount">1,900</span><span class="price-period">MXN / mes</span></div>
+            </div>
+          </div>
+          <ul class="pricing-card__features">
+            <li><span class="feat-check"><i data-lucide="check"></i></span> Agente IA conversacional (Atención reactiva)</li>
+            <li><span class="feat-check"><i data-lucide="check"></i></span> Resolución del 80% de consultas repetitivas</li>
+            <li><span class="feat-check"><i data-lucide="check"></i></span> Soporte multilingüe en +50 idiomas</li>
+            <li><span class="feat-check"><i data-lucide="check"></i></span> 300–600 conversaciones / mes según giro</li>
+            <li><span class="feat-check"><i data-lucide="check"></i></span> Capacitación y go-live incluidos</li>
+          </ul>
+          <a href="https://wa.me/5219902315899?text=Quiero%20saber%20más%20del%20plan%20CORE" target="_blank" class="btn btn--outline" id="ctaCore">
+            Empezar con CORE
+          </a>
+        </div>
+
+        <!-- Tarjeta 2: CYBERDECK -->
+        <div class="pricing-card" id="planCyberdeck">
+          <div class="pricing-card__header">
+            <h3 class="pricing-card__name">CYBERDECK</h3>
+            <p class="pricing-card__tagline">Potencia modular a tu medida</p>
+          </div>
+          <div class="pricing-dual">
+            <div class="price-block price-block--setup">
+              <span class="price-block__label">Configuración · Pago Único</span>
+              <div class="price-block__amount"><span class="price-currency">$</span><span class="price-amount">4,100</span><span class="price-period">MXN</span></div>
+            </div>
+            <div class="price-block__divider">+</div>
+            <div class="price-block price-block--monthly">
+              <span class="price-block__label">Mantenimiento Mensual</span>
+              <div class="price-block__amount"><span class="price-currency">$</span><span class="price-amount">2,500</span><span class="price-period">MXN / mes</span></div>
+            </div>
+          </div>
+          <ul class="pricing-card__features">
+            <li><span class="feat-check"><i data-lucide="check"></i></span> Todo lo del Plan CORE incluido</li>
+            <li><span class="feat-check"><i data-lucide="check"></i></span> 300–600 conversaciones / mes según giro</li>
+            <li><span class="feat-check"><i data-lucide="check"></i></span> <strong>Elige 3 módulos</strong> de nuestra lista:</li>
+          </ul>
+          <!-- Accordion: módulos a la carta -->
+          <div class="accordion" id="accordionCyberdeck">
+            <button class="accordion__trigger" aria-expanded="false" aria-controls="cyberdeckModules">
+              ➕ Ver las 6 herramientas disponibles
+            </button>
+            <div class="accordion__content" id="cyberdeckModules" hidden>
+              <ul class="modules-list" style="margin-top: 1rem; list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.8rem;">
+                <li style="display: flex; gap: 0.5rem; justify-content: flex-start; border: none; padding: 0;"><span style="color: var(--primary);">•</span> <span style="text-align: left; font-size: 0.9rem;"><strong>Matriz de Datos Visual:</strong> Reporte de leads y ventas.</span></li>
+                <li style="display: flex; gap: 0.5rem; justify-content: flex-start; border: none; padding: 0;"><span style="color: var(--primary);">•</span> <span style="text-align: left; font-size: 0.9rem;"><strong>Notificación de Intención:</strong> Calificación de leads y alertas de venta.</span></li>
+                <li style="display: flex; gap: 0.5rem; justify-content: flex-start; border: none; padding: 0;"><span style="color: var(--primary);">•</span> <span style="text-align: left; font-size: 0.9rem;"><strong>Gestión Temporal Autónoma:</strong> Sincronización con Google Calendar.</span></li>
+                <li style="display: flex; gap: 0.5rem; justify-content: flex-start; border: none; padding: 0;"><span style="color: var(--primary);">•</span> <span style="text-align: left; font-size: 0.9rem;"><strong>Protocolo de Seguimiento:</strong> Re-contacto automático de leads pausados.</span></li>
+                <li style="display: flex; gap: 0.5rem; justify-content: flex-start; border: none; padding: 0;"><span style="color: var(--primary);">•</span> <span style="text-align: left; font-size: 0.9rem;"><strong>Conexión a CRM:</strong> Integración directa (HubSpot, Salesforce, etc.).</span></li>
+                <li style="display: flex; gap: 0.5rem; justify-content: flex-start; border: none; padding: 0;"><span style="color: var(--primary);">•</span> <span style="text-align: left; font-size: 0.9rem;"><strong>Envío de info por correo:</strong> Envío automático de emails a clientes.</span></li>
+              </ul>
+            </div>
+          </div>
+          <a href="https://wa.me/5219902315899?text=Quiero%20saber%20más%20del%20plan%20CYBERDECK" target="_blank" class="btn btn--outline" id="ctaCyberdeck">
+            Armar mi Plan CYBERDECK
+          </a>
+        </div>
+
+        <!-- Tarjeta 3: NETRUNNER — FOCO VISUAL -->
+        <div class="pricing-card pricing-card--featured" id="planNetrunner">
+          <div class="pricing-card__badge">🔥 Recomendado</div>
+          <div class="pricing-card__header">
+            <h3 class="pricing-card__name">NETRUNNER</h3>
+            <p class="pricing-card__tagline">Navegación inteligente de leads para maximizar conversiones</p>
+          </div>
+          <div class="pricing-dual">
+            <div class="price-block price-block--setup">
+              <span class="price-block__label">Configuración · Pago Único</span>
+              <div class="price-block__amount"><span class="price-currency">$</span><span class="price-amount">4,900</span><span class="price-period">MXN</span></div>
+            </div>
+            <div class="price-block__divider">+</div>
+            <div class="price-block price-block--monthly">
+              <span class="price-block__label">Mantenimiento Mensual</span>
+              <div class="price-block__amount"><span class="price-currency">$</span><span class="price-amount">2,900</span><span class="price-period">MXN / mes</span></div>
+            </div>
+          </div>
+          <ul class="pricing-card__features">
+            <li><span class="feat-check"><i data-lucide="check"></i></span> Todo el Plan CORE incluido</li>
+            <li><span class="feat-check"><i data-lucide="check"></i></span> Matriz de Datos Visual (Dashboard)</li>
+            <li><span class="feat-check"><i data-lucide="check"></i></span> Detección y notificación de Intención</li>
+            <li><span class="feat-check"><i data-lucide="check"></i></span> Gestión Temporal Autónoma (Google Calendar)</li>
+            <li><span class="feat-check"><i data-lucide="check"></i></span> Protocolo de seguimiento automático</li>
+            <li><span class="feat-check"><i data-lucide="check"></i></span> Conexión a CRM (HubSpot, Salesforce…)</li>
+            <li><span class="feat-check"><i data-lucide="check"></i></span> Envío de información por correo</li>
+            <li><span class="feat-check"><i data-lucide="check"></i></span> Capacitación y go-live incluidos</li>
+          </ul>
+          <a href="https://wa.me/5219902315899?text=Quiero%20el%20plan%20NETRUNNER%20todo%20incluido" target="_blank" class="btn btn--primary pricing-card__cta-main" id="ctaNetrunner">
+            ¡Ir con Todo Incluido!
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Nota IVA + garantía -->
+      <p class="precios__nota">* Precios expresados en MXN. Se agrega IVA al requerir factura. Los costos de conversaciones de Meta (WhatsApp) se pagan directamente a Meta por el cliente.</p>
+    </div>
+  </section>
+
+
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__inner" style="align-items: center; text-align: center;">
+      
+      <!-- Columna 1: Links Parte 1 -->
+      <nav class="footer__links" aria-label="Footer navigation 1" style="align-items: center;">
+        <a href="index.html#ideal-para">¿Para quién?</a>
+        <a href="index.html#problema">El Problema</a>
+        <a href="index.html#superpoderes">Superpoderes</a>
+        <a href="taller.html">Taller IA</a>
+      </nav>
+
+      <!-- Columna 2: Links Parte 2 -->
+      <nav class="footer__links" aria-label="Footer navigation 2" style="align-items: center;">
+        <a href="precios.html">Precios</a>
+        <a href="faqs.html">FAQs</a>
+        <a href="quienes-somos.html">Quiénes Somos</a>
+      </nav>
+
+      <!-- Columna 3: Social & Copyright -->
+      <div class="footer__brand-block" style="display: flex; flex-direction: column; align-items: center; gap: 1rem;">
+        <div style="display: flex; gap: 1rem; align-items: center;">
+          <a href="https://www.facebook.com/NeuromanteIA" target="_blank" aria-label="Facebook" style="transition: transform var(--transition); display: inline-block;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+            <img src="facebook.png" alt="Facebook Neuromante" style="width: 36px; height: auto; object-fit: contain;" />
+          </a>
+          <a href="https://www.instagram.com/neuromante_ia" target="_blank" aria-label="Instagram" style="transition: transform var(--transition); display: inline-block;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+            <img src="Intagram.png" alt="Instagram Neuromante" style="width: 36px; height: auto; object-fit: contain;" />
+          </a>
+        </div>
+        <p class="footer__copy" style="font-size: 0.9rem; margin: 0; margin-bottom: 0.5rem;">&copy; 2025 Neuromante.<br>Todos los derechos reservados.</p>
+        <a href="https://wa.me/5219993879043" target="_blank" style="display: flex; align-items: center; gap: 0.5rem; color: var(--text-muted); font-size: 0.9rem; transition: color var(--transition); text-decoration: none;" onmouseover="this.style.color='var(--cyan)'" onmouseout="this.style.color='var(--text-muted)'">
+          <img src="icons8-whatsapp-50.png" alt="WhatsApp" style="width: 24px; height: 24px; object-fit: contain;" />
+          <span>(999) 387 90 43</span>
+        </a>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

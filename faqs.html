@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neuromante – Agentes Autónomos de IA para PYMEs</title>
+  <meta name="description" content="Neuromante diseña agentes de IA conversacionales que responden, califican y agendan citas por WhatsApp en menos de 10 segundos — 24/7 sin personal extra." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="Neuromante Imagotipo PNG.png" />
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#hero" class="navbar__brand">
+        <!-- Logo fondo oscuro para navbar oscura -->
+        <img src="Neuromante Imagotipo PNG.png" alt="Neuromante" class="navbar__logo" />
+      </a>
+      <nav class="navbar__links" id="navLinks">
+        <a href="index.html#ideal-para">¿Para quién?</a>
+        <a href="index.html#problema">El Problema</a>
+        <a href="index.html#superpoderes">Superpoderes</a>
+        <a href="taller.html">Taller IA</a>
+        <a href="precios.html">Precios</a>
+        <a href="faqs.html">FAQs</a>
+        <a href="quienes-somos.html">Quiénes Somos</a>
+      </nav>
+      <button class="navbar__hamburger" id="hamburger" aria-label="Menú">&#9776;</button>
+    </div>
+  </header>
+
+
+
+  <!-- ========== SECCIÓN 6: FAQS ========== -->
+  <section class="faqs" id="faqs">
+    <div class="container">
+
+      <h2 class="section-title">Preguntas Frecuentes</h2>
+
+      <div class="faq-list" id="faqList">
+
+        <div class="faq-item">
+          <button class="faq__trigger" aria-expanded="false" id="faq1-trigger" aria-controls="faq1-answer">
+            ¿Cuánto tiempo toma tener el agente listo y funcionando?
+            <span class="faq__arrow"><i data-lucide="chevron-right"></i></span>
+          </button>
+          <div class="faq__answer" id="faq1-answer" hidden>
+            <p>En promedio 5 a 7 días hábiles. El proceso incluye 5 fases: inmersión en tu negocio, arquitectura del agente, conectividad de canales, pruebas de estrés y go-live con capacitación a tu equipo — sin que necesites conocimientos técnicos.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq__trigger" aria-expanded="false" id="faq2-trigger" aria-controls="faq2-answer">
+            ¿Qué necesito tener listo antes de empezar?
+            <span class="faq__arrow"><i data-lucide="chevron-right"></i></span>
+          </button>
+          <div class="faq__answer" id="faq2-answer" hidden>
+            <p>Dos requisitos clave: (1) <strong>Facebook Business Manager verificado</strong> — Meta lo exige para autorizar el acceso a la API de WhatsApp Business; sin esto no es posible activar el agente. (2) <strong>Una tarjeta de crédito vinculada a Meta</strong> para que los costos de conversaciones de WhatsApp se paguen directamente a Meta (Neuromante no cobra sobreprecio por este rubro). Nosotros te guiamos en todo el proceso.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq__trigger" aria-expanded="false" id="faq3-trigger" aria-controls="faq3-answer">
+            ¿El agente reemplaza a mi equipo humano?
+            <span class="faq__arrow"><i data-lucide="chevron-right"></i></span>
+          </button>
+          <div class="faq__answer" id="faq3-answer" hidden>
+            <p>No. El agente es tu primer filtro — atiende el 80% de las consultas repetitivas para que tu equipo se enfoque en cerrar ventas y atender casos complejos. Cuando detecta un cliente furioso, confuso o una pregunta fuera de su alcance, escala automáticamente a un humano. Es un aliado, no un reemplazo.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq__trigger" aria-expanded="false" id="faq4-trigger" aria-controls="faq4-answer">
+            ¿Cómo evitan que la IA "invente" información?
+            <span class="faq__arrow"><i data-lucide="chevron-right"></i></span>
+          </button>
+          <div class="faq__answer" id="faq4-answer" hidden>
+            <p>Usamos una arquitectura <strong>RAG (Generación Aumentada por Recuperación)</strong>: el agente solo puede responder basándose en la documentación que tú nos proporcionas (manuales, precios, políticas). Configuramos el parámetro de "creatividad" de la IA al mínimo para forzar respuestas factuales. Si no encuentra la respuesta, está instruido para decirlo honestamente y derivar a un humano — nunca inventa.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq__trigger" aria-expanded="false" id="faq5-trigger" aria-controls="faq5-answer">
+            ¿Mis clientes van a saber que hablan con una IA?
+            <span class="faq__arrow"><i data-lucide="chevron-right"></i></span>
+          </button>
+          <div class="faq__answer" id="faq5-answer" hidden>
+            <p>Sí, y eso es intencional. Nuestro <strong>Protocolo de Honestidad</strong> establece que el agente se presenta claramente como un asistente virtual desde el primer mensaje. Esto no solo es ético, sino estratégico: gestiona las expectativas del usuario y aumenta la tolerancia ante posibles errores, fortaleciendo la confianza en tu marca a largo plazo.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq__trigger" aria-expanded="false" id="faq6-trigger" aria-controls="faq6-answer">
+            ¿Qué pasa si el cliente pregunta algo que el agente no sabe?
+            <span class="faq__arrow"><i data-lucide="chevron-right"></i></span>
+          </button>
+          <div class="faq__answer" id="faq6-answer" hidden>
+            <p>El agente reconoce su límite de forma natural ("déjame conectarte con alguien de mi equipo") y escala la conversación a un humano — sin que el cliente lo viva como un error. Los casos de clientes frustrados o solicitudes fuera del alcance del agente activan automáticamente una alerta a tu equipo.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq__trigger" aria-expanded="false" id="faq7-trigger" aria-controls="faq7-answer">
+            ¿Hay costos adicionales aparte de la mensualidad?
+            <span class="faq__arrow"><i data-lucide="chevron-right"></i></span>
+          </button>
+          <div class="faq__answer" id="faq7-answer" hidden>
+            <p>Hay dos costos que son independientes de Neuromante: (1) <strong>Costos de Meta (WhatsApp)</strong>: las conversaciones se facturan por "ventanas de 24h" directamente por Meta a tu tarjeta — Neuromante no cobra margen sobre esto. (2) <strong>Licencias de terceros</strong>: si usas CRM como HubSpot, Salesforce o Calendly Premium, esas suscripciones son responsabilidad del cliente. Todos los precios de Neuromante son más IVA al requerir factura.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq__trigger" aria-expanded="false" id="faq8-trigger" aria-controls="faq8-answer">
+            ¿El agente mejora con el tiempo?
+            <span class="faq__arrow"><i data-lucide="chevron-right"></i></span>
+          </button>
+          <div class="faq__answer" id="faq8-answer" hidden>
+            <p>Sí. Implementamos un proceso de <strong>optimización continua de conocimiento</strong>: la IA aprende de cada interacción corregida por humanos, volviéndose más precisa y experta en tu negocio con el tiempo. Adicionalmente, puedes actualizar su base de conocimiento cuando cambien tus precios, servicios o políticas.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq__trigger" aria-expanded="false" id="faq9-trigger" aria-controls="faq9-answer">
+            ¿Necesito instalar algo en mi teléfono o computadora?
+            <span class="faq__arrow"><i data-lucide="chevron-right"></i></span>
+          </button>
+          <div class="faq__answer" id="faq9-answer" hidden>
+            <p>No. El agente funciona sobre tu número de WhatsApp Business existente vía API de Meta. Nosotros manejamos toda la infraestructura en la nube — tú solo interactúas con tu panel de reportes y recibes las alertas en tu WhatsApp o email de preferencia.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq__trigger" aria-expanded="false" id="faq10-trigger" aria-controls="faq10-answer">
+            ¿Mis datos y los de mis clientes están seguros?
+            <span class="faq__arrow"><i data-lucide="chevron-right"></i></span>
+          </button>
+          <div class="faq__answer" id="faq10-answer" hidden>
+            <p>Absolutamente. Operamos bajo tres capas de seguridad: (1) <strong>APIs Enterprise-Grade</strong> — tus datos NO se usan para entrenar modelos públicos. (2) <strong>Encriptación TLS 1.2+</strong> en todos los datos en tránsito entre WhatsApp, los servidores de procesamiento y la IA. (3) <strong>Cumplimiento legal</strong> con la LFPDPPP (Ley Federal de Protección de Datos Personales en Posesión de los Particulares) de México.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq__trigger" aria-expanded="false" id="faq11-trigger" aria-controls="faq11-answer">
+            ¿Puedo cancelar en cualquier momento?
+            <span class="faq__arrow"><i data-lucide="chevron-right"></i></span>
+          </button>
+          <div class="faq__answer" id="faq11-answer" hidden>
+            <p>Sí, no hay permanencia mínima. Solo requerimos que nos notifiques con 30 días de anticipación para procesar la cancelación de forma ordenada.</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__inner" style="align-items: center; text-align: center;">
+      
+      <!-- Columna 1: Links Parte 1 -->
+      <nav class="footer__links" aria-label="Footer navigation 1" style="align-items: center;">
+        <a href="index.html#ideal-para">¿Para quién?</a>
+        <a href="index.html#problema">El Problema</a>
+        <a href="index.html#superpoderes">Superpoderes</a>
+        <a href="taller.html">Taller IA</a>
+      </nav>
+
+      <!-- Columna 2: Links Parte 2 -->
+      <nav class="footer__links" aria-label="Footer navigation 2" style="align-items: center;">
+        <a href="precios.html">Precios</a>
+        <a href="faqs.html">FAQs</a>
+        <a href="quienes-somos.html">Quiénes Somos</a>
+      </nav>
+
+      <!-- Columna 3: Social & Copyright -->
+      <div class="footer__brand-block" style="display: flex; flex-direction: column; align-items: center; gap: 1rem;">
+        <div style="display: flex; gap: 1rem; align-items: center;">
+          <a href="https://www.facebook.com/NeuromanteIA" target="_blank" aria-label="Facebook" style="transition: transform var(--transition); display: inline-block;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+            <img src="facebook.png" alt="Facebook Neuromante" style="width: 36px; height: auto; object-fit: contain;" />
+          </a>
+          <a href="https://www.instagram.com/neuromante_ia" target="_blank" aria-label="Instagram" style="transition: transform var(--transition); display: inline-block;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+            <img src="Intagram.png" alt="Instagram Neuromante" style="width: 36px; height: auto; object-fit: contain;" />
+          </a>
+        </div>
+        <p class="footer__copy" style="font-size: 0.9rem; margin: 0; margin-bottom: 0.5rem;">&copy; 2025 Neuromante.<br>Todos los derechos reservados.</p>
+        <a href="https://wa.me/5219993879043" target="_blank" style="display: flex; align-items: center; gap: 0.5rem; color: var(--text-muted); font-size: 0.9rem; transition: color var(--transition); text-decoration: none;" onmouseover="this.style.color='var(--cyan)'" onmouseout="this.style.color='var(--text-muted)'">
+          <img src="icons8-whatsapp-50.png" alt="WhatsApp" style="width: 24px; height: 24px; object-fit: contain;" />
+          <span>(999) 387 90 43</span>
+        </a>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
