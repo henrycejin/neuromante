@@ -62,7 +62,7 @@ const observer = new IntersectionObserver((entries) => {
 }, { threshold: 0.1 });
 
 document.querySelectorAll(
-  '.ideal-card-wrapper, .problema__col, .superpower, .pricing-card, .trust-item, .faq-item'
+  '.ideal-card-wrapper, .problema__col, .superpower, .pricing-card, .trust-item, .faq-item, .pillar-card, .process-step, .founder-card'
 ).forEach(el => {
   el.classList.add('fade-in');
   observer.observe(el);
