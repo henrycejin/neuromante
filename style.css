@@ -1440,8 +1440,8 @@ body {
   left: 0;
   right: 0;
   z-index: 900;
-  padding: 0.75rem 0;
-  background: rgba(6, 11, 22, 0.92);
+  padding: 0.65rem 0 calc(0.65rem + env(safe-area-inset-bottom, 0px));
+  background: rgba(6, 11, 22, 0.94);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-top: 1px solid var(--border);
@@ -1467,6 +1467,20 @@ body {
 .footer__links a {
   font-size: 0.84rem;
   white-space: nowrap;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  touch-action: manipulation;
+}
+
+.footer__wa-link,
+.footer__social-link {
+  min-height: 44px;
+  min-width: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  touch-action: manipulation;
 }
 
 .footer__brand-block {
