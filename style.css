@@ -1527,3 +1527,108 @@ body {
     display: none;
   }
 }
+
+
+/* ===== FONDO ATMOSFÉRICO Y TARJETAS ESTILO DASHBOARD NEUROMANTE ===== */
+body {
+  background-color: #050a14;
+  background-image:
+    radial-gradient(ellipse 65% 55% at 15% 10%, rgba(0, 185, 210, 0.16) 0%, transparent 65%),
+    radial-gradient(ellipse 50% 45% at 50% 18%, rgba(0, 245, 160, 0.11) 0%, transparent 65%),
+    radial-gradient(ellipse 55% 50% at 88% 85%, rgba(0, 215, 175, 0.10) 0%, transparent 65%);
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+/* Secciones transparentes para mantener el fondo continuo del dashboard */
+.brand-hero,
+.brand-section,
+.brand-section--alt,
+.page-hero,
+.ideal-para,
+.problema,
+.confianza,
+.superpoderes,
+.precios,
+.faqs,
+.taller,
+.quienes-somos {
+  background: transparent !important;
+}
+
+.brand-hero {
+  background-image:
+    radial-gradient(circle at 72% 38%, rgba(0, 245, 160, 0.12), transparent 45%),
+    linear-gradient(rgba(0, 229, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 229, 255, 0.025) 1px, transparent 1px) !important;
+  background-size: auto, 56px 56px, 56px 56px !important;
+}
+
+.brand-section--alt {
+  background: linear-gradient(180deg, rgba(8, 15, 28, 0.45) 0%, rgba(5, 10, 20, 0.2) 100%) !important;
+  border-top: 1px solid rgba(0, 229, 255, 0.07);
+  border-bottom: 1px solid rgba(0, 229, 255, 0.07);
+}
+
+/* Halo esmeralda-cian detrás del imagotipo, igual que en el dashboard */
+.brand-hero-card__emblem {
+  width: 164px;
+  height: 164px;
+  background: radial-gradient(circle, rgba(0, 245, 160, 0.24) 0%, rgba(0, 229, 255, 0.10) 48%, transparent 72%);
+}
+.brand-hero-card__logo {
+  width: 132px;
+  height: 132px;
+  filter: drop-shadow(0 0 24px rgba(0, 245, 160, 0.35));
+}
+
+/* Tarjetas translúcidas con estética exacta del dashboard */
+.brand-hero-card,
+.pillar-card,
+.process-step,
+.founder-card,
+.pricing-card,
+.trust-strip,
+.faq-item {
+  background: rgba(11, 18, 34, 0.72);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(0, 229, 255, 0.14);
+}
+
+/* Tarjeta destacada (estilo "Crear publicación" del dashboard) */
+.pillar-card--featured,
+.pricing-card--featured {
+  background: linear-gradient(135deg, rgba(0, 245, 160, 0.13) 0%, rgba(0, 195, 215, 0.06) 55%, rgba(11, 18, 34, 0.78) 100%);
+  border: 1px solid rgba(0, 245, 160, 0.32);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.35), 0 0 32px rgba(0, 245, 160, 0.10);
+}
+.pillar-card--featured .pillar-card__icon {
+  background: linear-gradient(135deg, #00f5a0 0%, #00e5ff 100%);
+  border-color: transparent;
+}
+.pillar-card--featured .pillar-card__icon i {
+  stroke: #04101a;
+}
+
+/* Badges tipo pill translúcido del dashboard */
+.pillar-card__tag {
+  background: rgba(0, 245, 160, 0.09);
+  border: 1px solid rgba(0, 245, 160, 0.25);
+  color: #00f5a0;
+  padding: 0.3rem 0.8rem;
+  border-radius: 50px;
+  font-size: 0.74rem;
+}
+.pillar-card__badge {
+  background: rgba(0, 245, 160, 0.14);
+  border: 1px solid rgba(0, 245, 160, 0.38);
+  color: #00f5a0;
+}
+
+.cta-panel {
+  background: linear-gradient(135deg, rgba(0, 245, 160, 0.10) 0%, rgba(0, 210, 230, 0.06) 100%);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(0, 245, 160, 0.24);
+}
